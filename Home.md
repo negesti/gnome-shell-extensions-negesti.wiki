@@ -15,9 +15,11 @@ replaced and windows are moved and resized.
 Modify the keybindings using gconf-editor. The Treenode is apps.metacity.window_keybindings.
 
 _TODO_
-
-* fix multi screen setup. When you use 2 screens, only the right screen is used for moving and resizing.
+* fix multiple screen aligened vertical
 * Windows that were snapped to the edge using the mouse are not moved
+
+__DONE__
+* multi screen support (horizontal)
 * move_to_center should maximize the window if it is already centered and correctly sized (e.g. press twice to maximize)
 
 

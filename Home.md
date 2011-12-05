@@ -1,21 +1,35 @@
 Please checkout the README files for the extensions
 
-> **putWindow** 
-https://github.com/negesti/gnome-shell-extensions-negesti/tree/master/putWindow@clemens.lab21.org
+## putWindow
 
-If you enable this extension the metacity move window keybindings are
-replaced and windows are moved and resized.
+For a basic explanation of the extension plz have a look at the readme.
 
-- move_to_side_n.... move to north edge, height: 50% width 100%
-- move_to_side_e.... move to easth edge, height: 100% width 50%
-- move_to_side_s.... move to south edge, height: 50% width 100%
-- move_to_side_w.... move to west  edge, height: 100% width 50%
+### Manual Install
+The extension does not require any addional libraries. The only requirement is, 
+that the keyboard bindings are defined in apps/metacity/window_keybindings
+1. Checkout the sources
+2. copy the file to ~/.local/share/gnome-shell/extensions/putWindow@clemens.lab21.org
+3. enable the extension with the gnome-tweak-tool 
 
-- move_to_corners: widht 50% height 50%
--- ne, se, sw, nw
-- move_to_center widht 50% height 50% 
+### Troubleshouting
 
-Modify the keybindings using gconf-editor. The Treenode is apps.metacity.window_keybindings.
+##### Check that the keyboard bindings are defined
+Start gconf-editor
+
+ * if it is not installed on your system run `sudo apt-get install gconf-editor`
+
+Navigate to _/apps/metacity/window_keybindings_
+
+* or run `gconf-editor /apps/metacity/window_keybindings`
+
+now you should see keybinding for move_to_center, move_to_corner_ne,....
+
+Check the values and the description: 
+
+`
+The format looks like "<Control>a" or "<Shift><Alt>F1". The parser is fairly liberal and allows lower or upper case, and also abbreviations such as "<Ctl>" and "<Ctrl>". If you set the option to the special string "disabled", then there will be no keybinding for this action.
+`
+
 
 ***
 

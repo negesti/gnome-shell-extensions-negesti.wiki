@@ -7,9 +7,13 @@ For a basic explanation of the extension plz have a look at the readme.
 ### Manual Install
 The extension does not require any addional libraries. The only requirement is, 
 that the keyboard bindings are defined in apps/metacity/window_keybindings
+
 1. Checkout the sources
-2. copy the file to ~/.local/share/gnome-shell/extensions/putWindow@clemens.lab21.org
-3. enable the extension with the gnome-tweak-tool 
+
+1. copy the files to ~/.local/share/gnome-shell/extensions/putWindow@clemens.lab21.org
+
+1. enable the extension with the gnome-tweak-tool 
+
 
 ### Troubleshouting
 

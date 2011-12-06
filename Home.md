@@ -2,7 +2,11 @@ Please checkout the README files for the extensions
 
 ## putWindow
 
-For a basic explanation of the extension plz have a look at the readme.
+For a basic explanation of the extension plz have a look at the readme. 
+
+If you prefer to watch a video:
+
+Thank fastrizwaan he created a (video at youtube)[http://www.youtube.com/watch?v=2XTdRSXoTMc] and postet it at [extensions.gnome.org](https://extensions.gnome.org/extension/39/put-windows/ )
 
 ### Manual Install
 The extension does not require any addional libraries. The only requirement is, 

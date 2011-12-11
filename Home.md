@@ -32,7 +32,7 @@ Navigate to _/apps/metacity/window_keybindings_
 
 now you should see keybinding for move_to_center, move_to_corner_ne,....
 
-If you want to use NUM-Pad 1-9 for moving around your windows don't forget the "_" e.g.KP_1, KP_2, ..., KP_HOME,KP_INSERT,.... 
+If you want to use NUM-Pad 1-9 for moving around your windows don't forget the "_" e.g.KP_1, KP_2, ..., KP_HOME,KP_INSERT,.... If you want to use the numpad I recommend to use the numbers instead of names (HOME, INSERT,...) depeding on your keyboard and distro "HOME" is not working (in metacity)
 
 
 Check the values and the description: 

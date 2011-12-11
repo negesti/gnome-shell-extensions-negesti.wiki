@@ -32,12 +32,19 @@ Navigate to _/apps/metacity/window_keybindings_
 
 now you should see keybinding for move_to_center, move_to_corner_ne,....
 
+If you want to use NUM-Pad 1-9 for moving around your windows don't forget the "_" e.g.KP_1, KP_2, ..., KP_HOME,KP_INSERT,.... 
+
+
 Check the values and the description: 
 
 `
 The format looks like "<Control>a" or "<Shift><Alt>F1". The parser is fairly liberal and allows lower or upper case, and also abbreviations such as "<Ctl>" and "<Ctrl>". If you set the option to the special string "disabled", then there will be no keybinding for this action.
 `
 
+##### Check if metacity can move your windows
+Please disable the extension and logout (Disabling the extension can not restore the default actions).
+
+When you login again, it is possible to move windows to north, east, south and west using the bindings you defined with gconf-editor. This is the default metacity behaviour and is not connected to this extension.
 
 ***
 

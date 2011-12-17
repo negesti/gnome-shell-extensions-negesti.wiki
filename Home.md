@@ -48,23 +48,6 @@ When you login again, it is possible to move windows to north, east, south and w
 
 ***
 
-### Known Issues
-
-##### Window Position if "Auto-Hide Top Panel" is enabled
-[Auto-Hide TopPanel](https://extensions.gnome.org/extension/42/auto-hide-top-panel/) is a really nice extension that hides the top panel and only shows it on mouse over. 
-Currently the top panel height is hard coded in the extension. This results in a really ugly gab if you move a window to "Top left" or "Top right". 
-
-As a workaround for the problem you can correct the offset in extension.js
-* open a extension.js 
- * `vim ~/.local/share/gnome-shell/extensions/putWindow@clemens.lab21.org/extension.js`
-* go to line#32 and change
- {_topBarHeight: XY,}
- to 
- {_topBarHeight: 0,}
-* restart gnome-shell (logout, alt+f2 "r", or `gnome-shell --replace &`)
-
-
-
 
 > **SimpleMenu** 
 https://github.com/negesti/gnome-shell-extensions-negesti/tree/master/simpleMenu@clemens.lab21.org

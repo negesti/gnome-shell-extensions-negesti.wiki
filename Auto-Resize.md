@@ -1,5 +1,8 @@
 ### WTH?
 
+**Please note this is a very early version of this feature and will have bugs!**
+_It will be available at extensions.gnome.org when its fully tested and stable_
+
 Define "prefered size and location" that allows to move windows to aconfigured location or circle between multiple configured locations.
 
 e.g. 

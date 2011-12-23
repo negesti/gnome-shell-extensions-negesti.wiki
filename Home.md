@@ -18,6 +18,8 @@ that the keyboard bindings are defined in apps/metacity/window_keybindings
 
 1. enable the extension with the gnome-tweak-tool 
 
+### Features
+[Auto Resize](https://github.com/negesti/gnome-shell-extensions-negesti/wiki/Auto-Resize)
 
 ### Troubleshouting
 

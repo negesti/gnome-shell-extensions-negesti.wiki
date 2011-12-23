@@ -1,4 +1,82 @@
-Connected Issues: 
+### WTH?
+
+Define "prefered size and location" that allows to move windows to aconfigured location or circle between multiple configured locations.
+
+e.g. 
+<super>KP_0 -> move to primary and maximize
+<super>KP_0 -> move to second and resize to w: 90% and h: 100%
+
+It should be possible to let the shell/extension move windows when they are created.
+
+- - - 
+
+**Current Status**
+
+* The configuration is stored in "putWindow.json" in the extension directory. 
+* As the binding makes no sense in gnome-shell, "move_to_workspace_1" is used as the keybinding and must be configure manually. (I am using <Super>KP_0)
+ `gconf-editor /apps/metacity/window_keybindings`
+* The configuration may not be self explaining: 
+
+
+```
+{
+  "locations": {
+    "Terminator": {                   // the name of app
+      "lastPosition": "0",            // required to cicle between the location
+      "autoMove": "false",            // should it be moved when created?
+      "positions": [{         // the relevant stuff       
+        "screen": "0",               // on which screen?
+        "width": "0.85",             // the width in %
+        "height": "1",               // the height in % (1 will maximize the window)
+        "x": "0.15",                 // the x position in %. -> 15% away from the left edge
+        "y": "0"                     // the y position in %
+       },{
+         "screen": "1",
+         "width": "0.7",
+         "height": "1",
+         "x": "0.3",
+         "y": "0"
+       }]
+    },"Firefox": {
+      "lastPosition": "0",
+      "autoMove": "false",
+      "positions": [{
+        "screen": "1",
+        "width": "0.7",
+        "height": "1",
+        "x": "0.3",
+        "y": "0"
+      }]
+    }
+  }
+}
+```
+
+**How to get the name of an application?**
+
+_This will change in future!_
+
+Currently the extension uses "Meta.Window.get_wm_class" to get the application name. This works fine for most applications, but fails for applications like skype. For skype get_wm_class returns "skype" for the main window and for all chat windows. 
+
+1. focus the window 
+2. open LookingGlas (alt + f2 "lg")
+3. run `global.display.focus_window.get_wm_class()`
+
+
+- - -
+
+
+
+**TODOs**
+
+* It is not possible to move a window to the other screen and maximize it
+* Using "get_wm_class()" is no good way to get the app name (skype mainwindow and chatwindow both return "skype")
+* reload config without restarting the extension/shell
+* Config UI 
+* an easy way to get the app name, 
+
+
+**Connected Issues:**
 
 * [move window when created](https://github.com/negesti/gnome-shell-extensions-negesti/issues/8)
 * [add additional sizes](https://github.com/negesti/gnome-shell-extensions-negesti/issues/4)

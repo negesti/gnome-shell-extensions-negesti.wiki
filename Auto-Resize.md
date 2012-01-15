@@ -13,6 +13,16 @@ It should be possible to let the shell/extension move windows when they are crea
 
 - - - 
 
+**Change Log**
+
+***Jan, 15 2012***
+
+* position (x, y, width and height) are expected as integers between 0 and 100
+* move to other screen and maximize works
+* simple config UI (python)
+
+- - -
+
 **Current Status**
 
 * The configuration is stored in "putWindow.json" in the extension directory. 
@@ -29,25 +39,25 @@ It should be possible to let the shell/extension move windows when they are crea
       "autoMove": "false",            // should it be moved when created?
       "positions": [{         // the relevant stuff       
         "screen": "0",               // on which screen?
-        "width": "0.85",             // the width in %
-        "height": "1",               // the height in % (1 will maximize the window)
-        "x": "0.15",                 // the x position in %. -> 15% away from the left edge
+        "width": "85",               // the width in %
+        "height": "100",             // the height in % (1 will maximize the window)
+        "x": "15",                   // the x position in %. -> 15% away from the left edge
         "y": "0"                     // the y position in %
        },{
-         "screen": "1",
-         "width": "0.7",
-         "height": "1",
-         "x": "0.3",
+         "screen": "100",
+         "width": "70",
+         "height": "100",
+         "x": "30",
          "y": "0"
        }]
     },"Firefox": {
       "lastPosition": "0",
       "autoMove": "false",
       "positions": [{
-        "screen": "1",
-        "width": "0.7",
-        "height": "1",
-        "x": "0.3",
+        "screen": "100",
+        "width": "70",
+        "height": "100",
+        "x": "30",
         "y": "0"
       }]
     }
@@ -57,14 +67,21 @@ It should be possible to let the shell/extension move windows when they are crea
 
 **How to get the name of an application?**
 
-_This will change in future!_
+_This may change in future!_
 
 Currently the extension uses "Meta.Window.get_wm_class" to get the application name. This works fine for most applications, but fails for applications like skype. For skype get_wm_class returns "skype" for the main window and for all chat windows. 
+
+__Option 1:__
 
 1. focus the window 
 2. open LookingGlas (alt + f2 "lg")
 3. run `global.display.focus_window.get_wm_class()`
 
+__Option 2:__
+
+1. open LookingGlas (alt + f2 "lg")
+2. Go to the "Windows" tab
+3. "wmclass" is what you are looking for
 
 - - -
 
@@ -72,10 +89,8 @@ Currently the extension uses "Meta.Window.get_wm_class" to get the application n
 
 **TODOs**
 
-* It is not possible to move a window to the other screen and maximize it
 * Using "get_wm_class()" is no good way to get the app name (skype mainwindow and chatwindow both return "skype")
 * reload config without restarting the extension/shell
-* Config UI 
 * an easy way to get the app name, 
 
 

@@ -1,19 +1,23 @@
-**Please note this is a very early version of this feature and will have bugs!**
 
-**It will be available at extensions.gnome.org when its fully tested and stable**
-
-
-Define "prefered size and location" that allows to move windows to aconfigured location or circle between multiple configured locations.
+Define "prefered size and location" that allows to move windows to a configured location or circle between multiple configured locations.
 
 e.g. 
-<super>KP_0 -> move to primary and maximize
-<super>KP_0 -> move to second and resize to w: 90% and h: 100%
 
-It should be possible to let the shell/extension move windows when they are created.
+<super>KP_0 -> move to primary and maximize
+
+<super>KP_0 -> move to second and resize to w: 90% and h: 100%
 
 - - - 
 
 **Change Log**
+
+***Feb, 17 2012***
+
+* Open Settings UI with a Button in Panel or StatusMenu
+* configure center and side width/height
+* add/delete apps and positions for apps
+* extension/shell reload not nesseccary to use edited config
+ ** Click close, test your settings, open Settings, save :)
 
 ***Jan, 15 2012***
 
@@ -23,14 +27,42 @@ It should be possible to let the shell/extension move windows when they are crea
 
 - - -
 
+
 **Current Status**
 
 * The configuration is stored in "putWindow.json" in the extension directory. 
 * As the binding makes no sense in gnome-shell, "move_to_workspace_1" is used as the keybinding and must be configure manually. (I am using <Super>KP_0)
  `gconf-editor /apps/metacity/window_keybindings`
-* The configuration may not be self explaining: 
+* The configuration can be edited using the settings window
+* It is possible to let the extension move windows when they are created
 
 
+
+**How to add a new application?**
+
+1. Make sure the application is running
+1. Open the settings ui
+1. configure & save
+
+
+- - -
+
+**TODOs**
+
+* Using "get_wm_class()" is no good way to get the app name (skype mainwindow and chatwindow both return "skype")
+* Translate the ui
+* There is a button to add config for "All" Applications, but it is not handled in the extension
+
+
+**Connected Issues:**
+
+* [move window when created](https://github.com/negesti/gnome-shell-extensions-negesti/issues/8)
+* [add additional sizes](https://github.com/negesti/gnome-shell-extensions-negesti/issues/4)
+
+
+- - -
+
+**Sample Config _(you dont have to edit it manual)_**
 ```
 {
   "locations": {
@@ -64,37 +96,3 @@ It should be possible to let the shell/extension move windows when they are crea
   }
 }
 ```
-
-**How to get the name of an application?**
-
-_This may change in future!_
-
-Currently the extension uses "Meta.Window.get_wm_class" to get the application name. This works fine for most applications, but fails for applications like skype. For skype get_wm_class returns "skype" for the main window and for all chat windows. 
-
-__Option 1:__
-
-1. focus the window 
-2. open LookingGlas (alt + f2 "lg")
-3. run `global.display.focus_window.get_wm_class()`
-
-__Option 2:__
-
-1. open LookingGlas (alt + f2 "lg")
-2. Go to the "Windows" tab
-3. "wmclass" is what you are looking for
-
-- - -
-
-
-
-**TODOs**
-
-* Using "get_wm_class()" is no good way to get the app name (skype mainwindow and chatwindow both return "skype")
-* reload config without restarting the extension/shell
-* an easy way to get the app name, 
-
-
-**Connected Issues:**
-
-* [move window when created](https://github.com/negesti/gnome-shell-extensions-negesti/issues/8)
-* [add additional sizes](https://github.com/negesti/gnome-shell-extensions-negesti/issues/4)

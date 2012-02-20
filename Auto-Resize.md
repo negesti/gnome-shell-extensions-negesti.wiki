@@ -55,8 +55,7 @@ e.g.
 **TODOs**
 
 * Using "get_wm_class()" is no good way to get the app name (skype mainwindow and chatwindow both return "skype")
-* Translate the ui
-* There is a button to add config for "All" Applications, but it is not handled in the extension
+* Translate the ui (if requested)
 
 
 **Connected Issues:**

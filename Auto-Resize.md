@@ -1,4 +1,3 @@
-
 Define "prefered size and location" that allows to move windows to a configured location or circle between multiple configured locations.
 
 e.g. 
@@ -11,13 +10,19 @@ e.g.
 
 **Change Log**
 
+***Feb, 20 2012***
+
+ * Added the posibility to configure location for Application "All"
+  * if no app specific config is found, "All" will be used
+ * fixed the cancel button (settings ui is recreated, changes are reverted)
+
 ***Feb, 17 2012***
 
 * Open Settings UI with a Button in Panel or StatusMenu
 * configure center and side width/height
 * add/delete apps and positions for apps
-* extension/shell reload not nesseccary to use edited config
- ** Click close, test your settings, open Settings, save :)
+* extension/shell reload not necessary to use edited config
+ * Click close, test your settings, open Settings, save :)
 
 ***Jan, 15 2012***
 

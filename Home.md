@@ -30,6 +30,7 @@ Navigate to _/apps/metacity/window_keybindings
 
 now you should see keybinding for: 
 
+    move_to_workspace_1      // used for move to "configure location"
     move_to_center,
     move_to_corner_ne, move_to_corner_se, move_to_corner_sw, move_to_corner_nw
     move_to_side_n, move_to_side_e, move_to_side_s, move_to_side_w
@@ -59,6 +60,7 @@ The gconf-editor says about keybindings:
 
 Use this commands to set the bindings to <super> + numpad numbers: 
 
+    gconftool -t string  -s /apps/metacity/window_keybindings/move_to_workspace_1 "<super>KP_0"
     gconftool -t string  -s /apps/metacity/window_keybindings/move_to_center "<super>KP_5"
     gconftool -t string  -s /apps/metacity/window_keybindings/move_to_corner_ne "<super>KP_9"
     gconftool -t string  -s /apps/metacity/window_keybindings/move_to_corner_nw "<super>KP_7"

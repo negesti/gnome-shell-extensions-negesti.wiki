@@ -2,11 +2,13 @@ Please checkout the README files for the extensions
 
 ## putWindow
 
-For a basic explanation of the extension plz have a look at the readme. 
+If you enable this extension the metacity move window keybindings are replaced to 
+work more like the compiz put window plugin.
 
-If you prefer to watch a video:
+Fastrizwaan has created a: [video at youtube](http://www.youtube.com/watch?v=2XTdRSXoTMc): Thanks!
 
-Thank fastrizwaan he created a [video at youtube](http://www.youtube.com/watch?v=2XTdRSXoTMc) and postet it at [extensions.gnome.org](https://extensions.gnome.org/extension/39/put-windows/ )
+*  [Auto Resize](https://github.com/negesti/gnome-shell-extensions-negesti/wiki/Auto-Resize)
+
 
 ### Manual Install
 The extension does not require any addional libraries. The only requirement is, 
@@ -43,7 +45,7 @@ Sample Return for Numpad 1 (KP_1):
 
     KeyPress event, serial 32, synthetic NO, window 0x2800001,
        root 0x15d, subw 0x0, time 17466020, (139,112), root:(141,168),
-       state 0x10, keycode 87 (keysym 0xffb1, KP_1), same_screen YES,
+       state 0x10, keycode 87 (keysym 0xffb1, **KP_1**), same_screen YES,
        ... 
 
 

@@ -76,7 +76,7 @@ e.g.
       "positions": [{         // the relevant stuff       
         "screen": "0",               // on which screen?
         "width": "85",               // the width in %
-        "height": "100",             // the height in % (1 will maximize the window)
+        "height": "100",             // the height in % (100 will maximize the window)
         "x": "15",                   // the x position in %. -> 15% away from the left edge
         "y": "0"                     // the y position in %
        },{

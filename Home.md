@@ -1,4 +1,3 @@
-
 PutWindow
 =========
 
@@ -62,16 +61,16 @@ If you are not sure, whats the name of the key you want to use, find it out with
 
 Use this commands to set the bindings to super + numpad numbers: 
 
-        gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-1 "['<Alt>KP_0']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-center "['<Alt>KP_5']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-ne "['<Alt>KP_9']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-nw "['<Alt>KP_7']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-se "['<Alt>KP_3']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-sw "['<Alt>KP_1']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-side-n "['<Alt>KP_8']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-side-s "['<Alt>KP_2']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-side-e "['<Alt>KP_6']"
-        gsettings set org.gnome.desktop.wm.keybindings move-to-side-w "['<Alt>KP_4']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-workspace-1 "['<Super>KP_0']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-center "['<Super>>KP_5']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-ne "['<Super>>KP_9']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-nw "['<Super>>KP_7']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-se "['<Super>>KP_3']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-corner-sw "['<Super>>KP_1']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-side-n "['<Super>>KP_8']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-side-s "['<Super>>KP_2']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-side-e "['<Super>>KP_6']"
+        gsettings set org.gnome.desktop.wm.keybindings move-to-side-w "['<Super>>KP_4']"
 
 
 #### Using dconf-editor

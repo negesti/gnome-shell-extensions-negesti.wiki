@@ -49,6 +49,16 @@ e.g.
 1. Open the settings ui
 1. configure & save
 
+**Adding application without settings UI**
+It is possible to add configuration directly to the json file. 
+
+1. get the wm_class of the application. 
+ 1. Focus the window in question
+ 1. Open LookingGlass (alt + f2 : lg)
+ 1. `global.display.focus_window.get_wm_class()`
+1. add a "locations" entry for the wm_class (see below for examples)
+1. Check that the json is valid
+1. Save the file
 
 - - -
 

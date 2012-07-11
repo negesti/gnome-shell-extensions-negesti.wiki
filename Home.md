@@ -1,7 +1,8 @@
 PutWindow
 =========
 
-An gnome-shell extension that makes window movement a lot easier. It tries to 
+An gnome-shell extension that makes window movement a lot easier. It can be compared with a basic version of the compiz grid plugin.
+
 [README](https://github.com/negesti/gnome-shell-extensions-negesti/blob/master/README.md)
 
 Fastrizwaan has created a [video!](http://www.youtube.com/watch?v=2XTdRSXoTMc)  THANKS!

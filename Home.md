@@ -1,8 +1,9 @@
 PutWindow
 =========
 
-If you enable this extension the metacity move window keybindings are replaced to
-work more like the compiz put window plugin. [README](https://github.com/negesti/gnome-shell-extensions-negesti/blob/master/README.md)
+An gnome-shell extension that makes window movement a lot easier. It can be compared with a basic version of the compiz grid plugin.
+
+[README](https://github.com/negesti/gnome-shell-extensions-negesti/blob/master/README.md)
 
 Fastrizwaan has created a [video!](http://www.youtube.com/watch?v=2XTdRSXoTMc)  THANKS!
 
@@ -30,12 +31,12 @@ Settings the keyboard bindings
 Open https://extensions.gnome.org/local in your browser and open the preferences. (Keybindings
 are collapsed by default)
 
-If you want to use NUM-Pad 1-9 for moving around your windows don't forget the "_" e.g.KP_1, KP_2, ... and use the numbers instead of names (HOME, INSERT,...) i had some problems with the Named buttons.
+If you want to use NUM-Pad 1-9 for moving around your windows make sure, the Numpad is enabled e.g. use the numbers instead of names (HOME, INSERT,...) i had some problems with the Named buttons.
 
 
 **Default Bindings**
 
-After installing the extensions default bidnings are loaded from the schema file: 
+After installing the extensions default bindings are loaded from the schema file: 
  
  * **put-to-center**      _<Super>KP_5_
  * **put-to-location**    _<Super>KP_0_

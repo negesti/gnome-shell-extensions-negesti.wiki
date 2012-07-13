@@ -37,12 +37,12 @@ e.g.
 - - -
 
 
-**Current Status**
+**Gnome-shell 3.2**
 
 * The configuration is stored in "putWindow.json" in the extension directory. 
 * As the binding makes no sense in gnome-shell, "move_to_workspace_1" is used as the keybinding and must be configure manually. (I am using <Super>KP_0)
  `gconf-editor /apps/metacity/window_keybindings`
-* The configuration can be edited using the settings window
+* The configuration can be edited using the settings window/prefs tool
 * It is possible to let the extension move windows when they are created
 
 

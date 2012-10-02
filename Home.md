@@ -92,7 +92,7 @@ The gconf-editor says about keybindings:
 
 ### "automatic" using gconftool (or gconftool-2)
 
-Use this commands to set the bindings to <super> + numpad numbers: 
+Use these commands to set the bindings to <super> + numpad numbers: 
 
     gconftool -t string  -s /apps/metacity/window_keybindings/move_to_workspace_1 "<super>KP_0"
     gconftool -t string  -s /apps/metacity/window_keybindings/move_to_center "<super>KP_5"

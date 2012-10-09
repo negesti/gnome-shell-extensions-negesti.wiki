@@ -37,20 +37,22 @@ are collapsed by default)
 If you want to use NUM-Pad 1-9 for moving around your windows make sure, the Numpad is enabled e.g. use the numbers instead of names (HOME, INSERT,...) i had some problems with the Named buttons.
 
 
-**Default Bindings**
+**Default values**
 
 After installing the extensions default bindings are loaded from the schema file: 
  
- * **put-to-center**      _<Super>KP_5_
- * **put-to-location**    _<Super>KP_0_
- * **put-to-corner-ne**   _<Super>KP_9_
- * **put-to-corner-nw**   _<Super>KP_7_
- * **put-to-corner-se** _<Super>KP_3_
- * **put-to-corner-sw** _<Super>KP_1_
- * **put-to-side-n** _<Super>KP_8_
- * **put-to-side-s** _<Super>KP_2_
- * **put-to-side-e** _<Super>KP_6_
- * **put-to-side-w** _<Super>KP_4_
+ * **put-to-center**      _&lt;Super&gt;KP_5_
+ * **put-to-location**    _&lt;Super&gt;KP_0_
+ * **put-to-corner-ne**   _&lt;Super&gt;KP_9_
+ * **put-to-corner-nw**   _&lt;Super&gt;KP_7_
+ * **put-to-corner-se** _&lt;Super&gt;KP_3_
+ * **put-to-corner-sw** _&lt;Super&gt;KP_1_
+ * **put-to-side-n** _&lt;Super&gt;KP_8_
+ * **put-to-side-s** _&lt;Super&gt;KP_2_
+ * **put-to-side-e** _&lt;Super&gt;KP_6_
+ * **put-to-side-w** _&lt;Super&gt;KP_4_
+ * **put-to-left-screen** _&lt;Super&gt;Left_
+ * **put-to-right-screen** _&lt;Super&gt;Right_
 
 Gnome Shell 3.2
 ---------------

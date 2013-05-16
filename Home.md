@@ -13,22 +13,34 @@ Fastrizwaan has created a [video!](http://www.youtube.com/watch?v=2XTdRSXoTMc)  
 
 Install
 -------
-The extension does not require any addional libraries. 
+The extension does not require any additional libraries. 
 
-### gnome.extensions.org
+### gnome.extensions.org (Recommended)
 
 Install the extension from [Gnome Extensions](https://extensions.gnome.org/extension/39/put-windows/)
 
-### Manual
+### Manual 
 
 1. Checkout the sources
-1. copy the files to ~/.local/share/gnome-shell/extensions/putWindow@clemens.lab21.org
+1. copy the putWindow@clemens.lab21.org folder to ~/.local/share/gnome-shell/extensions/
+1. restart the shell
+ 1. Using "run command": Alt + F2, r
+ 1. In a terminal: `gnome-shell --replace &`
 1. enable the extension with the gnome-tweak-tool 
+
+What? give me code!
+
+          cd /tmp 
+          git clone https://github.com/negesti/gnome-shell-extensions-negesti.git delme
+          mv delme/putWindow@clemens.lab21.org ~/.local/share/gnome-shell/extensions/
+          gnome-shell --replace &
+          gnome-tweak-tool
+
 
 **Keyboard bindings**
 ------------------------------
 
-Gnome Shell 3.4
+Gnome Shell >= 3.4
 ---------------
 
 Open https://extensions.gnome.org/local in your browser and open the preferences. (Keybindings

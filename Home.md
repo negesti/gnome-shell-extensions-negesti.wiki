@@ -63,8 +63,8 @@ After installing the extensions default bindings are loaded from the schema file
  * **put-to-side-s** _&lt;Super&gt;KP_2_
  * **put-to-side-e** _&lt;Super&gt;KP_6_
  * **put-to-side-w** _&lt;Super&gt;KP_4_
- * **put-to-left-screen** _&lt;Super&gt;Left_
- * **put-to-right-screen** _&lt;Super&gt;Right_
+ * **put-to-left-screen** _&lt;Super&gt;&lt;Shift&gt;Left_
+ * **put-to-right-screen** _&lt;Super&gt;&lt;Shift&gt;Right_
 
 Gnome Shell 3.2
 ---------------

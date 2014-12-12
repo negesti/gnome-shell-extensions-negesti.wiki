@@ -1,6 +1,4 @@
 
-Gnome Shell 3.2
----------------
 Start gconf-editor
 
  * if it is not installed on your system run `sudo apt-get install gconf-editor`

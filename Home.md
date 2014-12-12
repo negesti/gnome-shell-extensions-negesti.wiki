@@ -66,4 +66,4 @@ After installing the extensions default bindings are loaded from the schema file
  * **put-to-left-screen** _&lt;Super&gt;Left_
  * **put-to-right-screen** _&lt;Super&gt;Right_
 
-[Keyboard settings in gnome-shell < 3.2](nome-shell-3.2)
+[Keyboard settings in gnome-shell < 3.2](gnome-shell-3.2)

@@ -1,3 +1,6 @@
+The keybinding can not be stored in a custom schema. The extension uses de predefined bindings
+/apps/metacity/window_keybindings. Modify them with gconf-editor/gconftool/gconftool-2.
+    run gconf-editor /apps/metacity/window_keybindings
 
 Start gconf-editor
 

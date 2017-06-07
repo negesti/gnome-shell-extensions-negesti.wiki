@@ -24,8 +24,8 @@ Install the extension from [Gnome Extensions](https://extensions.gnome.org/exten
 1. Checkout the sources
 1. copy the putWindow@clemens.lab21.org folder to ~/.local/share/gnome-shell/extensions/
 1. restart the shell
- 1. Using "run command": Alt + F2, r
- 1. In a terminal: `gnome-shell --replace &`
+    1. Using "run command": Alt + F2, r
+    1. In a terminal: `gnome-shell --replace &`
 1. enable the extension with the gnome-tweak-tool 
 
 What? give me code!

@@ -22,6 +22,7 @@ Install the extension from [Gnome Extensions](https://extensions.gnome.org/exten
 ### Manual 
 
 1. Checkout the sources
+    1. Switch to branch "develop"
 1. copy the putWindow@clemens.lab21.org folder to ~/.local/share/gnome-shell/extensions/
 1. restart the shell
     1. Using "run command": Alt + F2, r
@@ -32,6 +33,8 @@ What? give me code!
 
           cd /tmp 
           git clone https://github.com/negesti/gnome-shell-extensions-negesti.git delme
+          cd delme
+          git checkout develop
           mv delme/putWindow@clemens.lab21.org ~/.local/share/gnome-shell/extensions/
           gnome-shell --replace &
           gnome-tweak-tool
